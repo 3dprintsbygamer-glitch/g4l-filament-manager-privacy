@@ -5,6 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
   <title>G4L Filament Manager | Built for Makers</title>
+ 
+  <link rel="icon" type="image/png" href="G4L%20APP%20ICON.png" />
 
   <meta
     name="description"
@@ -121,17 +123,14 @@
     }
 
     .brand-mark {
-      width: 42px;
-      height: 42px;
-      border-radius: 50%;
-      display: grid;
-      place-items: center;
-      background: var(--g4l-yellow);
-      color: #000;
-      font-size: 15px;
-      font-weight: 1000;
-      box-shadow: 0 0 22px rgba(255, 214, 0, 0.14);
-    }
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  display: block;
+  object-fit: cover;
+  border: 1px solid rgba(255, 214, 0, 0.35);
+  box-shadow: 0 0 18px rgba(255, 214, 0, 0.18);
+}
 
     .brand-text {
       display: flex;
@@ -333,22 +332,18 @@
     }
 
     .hero-logo {
-      position: relative;
-      z-index: 2;
-      width: 190px;
-      height: 190px;
-      display: grid;
-      place-items: center;
-      border-radius: 50%;
-      background: var(--g4l-yellow);
-      color: #050505;
-      font-size: 62px;
-      font-weight: 1000;
-      letter-spacing: -0.07em;
-      box-shadow:
-        0 0 0 12px rgba(255, 214, 0, 0.04),
-        0 0 70px rgba(255, 214, 0, 0.14);
-    }
+  position: relative;
+  z-index: 2;
+  width: 240px;
+  height: 240px;
+  display: block;
+  object-fit: contain;
+  border-radius: 22px;
+  border: 1px solid rgba(255, 214, 0, 0.28);
+  box-shadow:
+    0 0 0 12px rgba(255, 214, 0, 0.04),
+    0 0 70px rgba(255, 214, 0, 0.16);
+}
 
     .section-wrap {
       max-width: var(--max-width);
@@ -770,11 +765,10 @@
         min-height: 260px;
       }
 
-      .hero-logo {
-        width: 145px;
-        height: 145px;
-        font-size: 46px;
-      }
+    .hero-logo {
+  width: 170px;
+  height: 170px;
+}
 
       .feature-grid,
       .audience-grid,
@@ -813,9 +807,11 @@
 
       <a class="brand" href="./">
 
-        <span class="brand-mark">
-          G4L
-        </span>
+      <img
+  class="brand-mark"
+  src="G4L%20APP%20ICON.png"
+  alt="G4L Filament Manager logo"
+/>
 
         <span class="brand-text">
           G4L Filament Manager
@@ -921,9 +917,11 @@
         aria-label="G4L Filament Manager branding"
       >
 
-        <div class="hero-logo">
-          G4L
-        </div>
+      <img
+  class="hero-logo"
+  src="G4L%20APP%20ICON.png"
+  alt="G4L Filament Manager logo"
+/>
 
       </div>
 
