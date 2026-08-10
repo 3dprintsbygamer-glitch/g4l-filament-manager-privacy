@@ -1,76 +1,1050 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Delete Your G4L Filament Manager Account</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            max-width: 900px;
-            margin: 40px auto;
-            padding: 20px;
-            background: #111;
-            color: #fff;
-            line-height: 1.7;
-        }
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-        h1 {
-            color: #ffd600;
-        }
+  <title>Delete Your Account | G4L Filament Manager</title>
 
-        h2 {
-            color: #ffd600;
-            margin-top: 30px;
-        }
+  <meta
+    name="description"
+    content="Request deletion of your G4L Filament Manager account and associated personal data."
+  />
 
-        a {
-            color: #ffd600;
-        }
+  <style>
+    :root {
+      --g4l-yellow: #ffd600;
+      --g4l-yellow-soft: #ffe44d;
+      --background: #090909;
+      --surface: #111111;
+      --surface-light: #191919;
+      --border: #303030;
+      --text: #f5f5f5;
+      --muted: #b8b8b8;
+      --danger: #ff6666;
+      --max-width: 1080px;
+    }
 
-        .box {
-            background: #1d1d1d;
-            padding: 20px;
-            border-radius: 10px;
-        }
-    </style>
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      background:
+        radial-gradient(
+          circle at top right,
+          rgba(255, 214, 0, 0.08),
+          transparent 28rem
+        ),
+        var(--background);
+      color: var(--text);
+      font-family:
+        Inter,
+        ui-sans-serif,
+        system-ui,
+        -apple-system,
+        BlinkMacSystemFont,
+        "Segoe UI",
+        sans-serif;
+      line-height: 1.7;
+    }
+
+    a {
+      color: var(--g4l-yellow);
+      text-decoration: none;
+    }
+
+    a:hover,
+    a:focus {
+      color: var(--g4l-yellow-soft);
+      text-decoration: underline;
+    }
+
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: auto;
+    }
+
+    .skip-link:focus {
+      left: 20px;
+      top: 20px;
+      z-index: 999;
+      padding: 10px 14px;
+      background: var(--g4l-yellow);
+      color: #000;
+      border-radius: 8px;
+      font-weight: 800;
+    }
+
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(9, 9, 9, 0.94);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid rgba(255, 214, 0, 0.18);
+    }
+
+    .nav {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 14px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 24px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      color: #fff;
+      font-weight: 900;
+      letter-spacing: -0.02em;
+      white-space: nowrap;
+    }
+
+    .brand:hover {
+      text-decoration: none;
+      color: #fff;
+    }
+
+    .brand-mark {
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      background: var(--g4l-yellow);
+      color: #000;
+      font-size: 15px;
+      font-weight: 1000;
+      box-shadow: 0 0 22px rgba(255, 214, 0, 0.14);
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.15;
+    }
+
+    .brand-text small {
+      margin-top: 3px;
+      color: var(--muted);
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+    }
+
+    .nav-links a {
+      padding: 8px 11px;
+      border-radius: 8px;
+      color: #dedede;
+      font-size: 14px;
+      font-weight: 700;
+    }
+
+    .nav-links a:hover,
+    .nav-links a:focus {
+      background: #171717;
+      color: var(--g4l-yellow);
+      text-decoration: none;
+    }
+
+    .nav-links a.active {
+      color: var(--g4l-yellow);
+      background: rgba(255, 214, 0, 0.08);
+    }
+
+    .nav-links .app-button {
+      background: var(--g4l-yellow);
+      color: #000;
+      border: 1px solid var(--g4l-yellow);
+    }
+
+    .nav-links .app-button:hover,
+    .nav-links .app-button:focus {
+      background: var(--g4l-yellow-soft);
+      color: #000;
+    }
+
+    .hero {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 72px 24px 38px;
+    }
+
+    .eyebrow {
+      margin: 0 0 10px;
+      color: var(--g4l-yellow);
+      font-size: 13px;
+      font-weight: 900;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 0;
+      max-width: 790px;
+      font-size: clamp(38px, 7vw, 68px);
+      line-height: 1.04;
+      letter-spacing: -0.045em;
+    }
+
+    .hero-copy {
+      max-width: 760px;
+      margin: 22px 0 0;
+      color: #d0d0d0;
+      font-size: 18px;
+    }
+
+    .hero-note {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 26px;
+      padding: 9px 13px;
+      background: #151515;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .hero-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--g4l-yellow);
+      box-shadow: 0 0 12px rgba(255, 214, 0, 0.45);
+    }
+
+    main {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 18px 24px 70px;
+    }
+
+    .primary-card {
+      position: relative;
+      overflow: hidden;
+      padding: 34px;
+      background:
+        linear-gradient(
+          135deg,
+          rgba(255, 214, 0, 0.10),
+          rgba(255, 214, 0, 0.02) 52%
+        ),
+        var(--surface);
+      border: 1px solid rgba(255, 214, 0, 0.28);
+      border-radius: 20px;
+    }
+
+    .primary-card::after {
+      content: "G4L";
+      position: absolute;
+      right: -12px;
+      bottom: -42px;
+      color: rgba(255, 214, 0, 0.035);
+      font-size: 155px;
+      line-height: 1;
+      font-weight: 1000;
+      pointer-events: none;
+    }
+
+    .primary-card h2 {
+      position: relative;
+      z-index: 1;
+      margin: 0 0 12px;
+      color: var(--g4l-yellow);
+      font-size: 28px;
+      letter-spacing: -0.025em;
+    }
+
+    .primary-card p {
+      position: relative;
+      z-index: 1;
+      max-width: 790px;
+      margin: 8px 0;
+      color: #d9d9d9;
+    }
+
+    .action-row {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-top: 24px;
+    }
+
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 46px;
+      padding: 11px 18px;
+      border-radius: 10px;
+      border: 1px solid var(--g4l-yellow);
+      font-weight: 900;
+      transition:
+        transform 0.15s ease,
+        background 0.15s ease;
+    }
+
+    .button:hover,
+    .button:focus {
+      text-decoration: none;
+      transform: translateY(-1px);
+    }
+
+    .button-primary {
+      background: var(--g4l-yellow);
+      color: #000;
+    }
+
+    .button-primary:hover,
+    .button-primary:focus {
+      background: var(--g4l-yellow-soft);
+      color: #000;
+    }
+
+    .button-secondary {
+      background: transparent;
+      color: var(--g4l-yellow);
+    }
+
+    .button-secondary:hover,
+    .button-secondary:focus {
+      background: rgba(255, 214, 0, 0.07);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+      margin-top: 18px;
+    }
+
+    .section {
+      padding: 30px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+    }
+
+    .section.full {
+      grid-column: 1 / -1;
+    }
+
+    .section h2 {
+      margin: 0 0 15px;
+      color: var(--g4l-yellow);
+      font-size: 23px;
+      line-height: 1.3;
+      letter-spacing: -0.02em;
+    }
+
+    .section h3 {
+      margin: 24px 0 8px;
+      color: #fff;
+      font-size: 17px;
+    }
+
+    .section p {
+      margin: 10px 0;
+      color: #d4d4d4;
+    }
+
+    .section ul,
+    .section ol {
+      margin: 12px 0 8px;
+      padding-left: 24px;
+      color: #d4d4d4;
+    }
+
+    .section li {
+      margin: 8px 0;
+    }
+
+    .numbered-step {
+      display: flex;
+      gap: 16px;
+      align-items: flex-start;
+      margin-top: 18px;
+    }
+
+    .step-number {
+      flex: 0 0 auto;
+      width: 38px;
+      height: 38px;
+      display: grid;
+      place-items: center;
+      border-radius: 50%;
+      background: rgba(255, 214, 0, 0.09);
+      border: 1px solid rgba(255, 214, 0, 0.28);
+      color: var(--g4l-yellow);
+      font-weight: 900;
+    }
+
+    .step-content {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .step-content strong {
+      display: block;
+      margin-bottom: 4px;
+      color: #fff;
+    }
+
+    .step-content p {
+      margin: 0;
+      color: var(--muted);
+    }
+
+    .note {
+      margin-top: 20px;
+      padding: 16px 18px;
+      background: #181818;
+      border-left: 3px solid var(--g4l-yellow);
+      border-radius: 0 10px 10px 0;
+      color: #d7d7d7;
+    }
+
+    .warning {
+      margin-top: 20px;
+      padding: 16px 18px;
+      background: rgba(255, 102, 102, 0.06);
+      border: 1px solid rgba(255, 102, 102, 0.20);
+      border-radius: 10px;
+      color: #dedede;
+    }
+
+    .warning strong {
+      color: #ff9a9a;
+    }
+
+    .contact-card {
+      margin-top: 18px;
+      padding: 20px;
+      background: #181818;
+      border: 1px solid #333;
+      border-radius: 12px;
+    }
+
+    .contact-card p {
+      margin: 7px 0;
+    }
+
+    .contact-card strong {
+      color: #fff;
+    }
+
+    .small-copy {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .mission {
+      margin-top: 18px;
+      padding: 28px;
+      background: #101010;
+      border: 1px solid #292929;
+      border-radius: 18px;
+    }
+
+    .mission h2 {
+      margin: 0 0 10px;
+      color: var(--g4l-yellow);
+      font-size: 22px;
+    }
+
+    .mission p {
+      max-width: 800px;
+      margin: 7px 0;
+      color: #cfcfcf;
+    }
+
+    footer {
+      border-top: 1px solid #242424;
+      background: #080808;
+    }
+
+    .footer-inner {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 28px 24px 40px;
+      display: flex;
+      justify-content: space-between;
+      gap: 24px;
+      flex-wrap: wrap;
+      color: #929292;
+      font-size: 13px;
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+
+    .footer-links a {
+      color: #bdbdbd;
+    }
+
+    @media (max-width: 850px) {
+      .nav {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+
+      .nav-links {
+        justify-content: flex-start;
+      }
+
+      .hero {
+        padding-top: 50px;
+      }
+
+      .grid {
+        grid-template-columns: 1fr;
+      }
+
+      .section.full {
+        grid-column: auto;
+      }
+    }
+
+    @media (max-width: 560px) {
+      .brand-text small {
+        display: none;
+      }
+
+      .nav-links {
+        gap: 3px;
+      }
+
+      .nav-links a {
+        font-size: 13px;
+      }
+
+      .hero {
+        padding-top: 40px;
+      }
+
+      .hero-copy {
+        font-size: 16px;
+      }
+
+      .primary-card,
+      .section,
+      .mission {
+        padding: 22px;
+      }
+
+      .button {
+        width: 100%;
+      }
+    }
+  </style>
 </head>
+
 <body>
 
-<h1>Delete Your G4L Filament Manager Account</h1>
+  <a class="skip-link" href="#main-content">
+    Skip to account deletion information
+  </a>
 
-<div class="box">
+  <header class="site-header">
 
-<p>If you would like your G4L Filament Manager account deleted, you may request deletion at any time.</p>
+    <nav class="nav" aria-label="Main navigation">
 
-<h2>How to Request Account Deletion</h2>
+      <a class="brand" href="./">
 
-<ol>
-<li>Email us at <strong>g4lreviews@gmail.com</strong>.</li>
-<li>Use the subject line <strong>Delete My Account</strong>.</li>
-<li>Include the email address associated with your account.</li>
-</ol>
+        <span class="brand-mark">
+          G4L
+        </span>
 
-<h2>What Will Be Deleted</h2>
+        <span class="brand-text">
+          G4L Filament Manager
+          <small>Built for makers.</small>
+        </span>
 
-<ul>
-<li>Your account information</li>
-<li>Your profile information</li>
-<li>Your filament inventory</li>
-<li>Your printers</li>
-<li>Your print jobs</li>
-<li>Your workspace/family information (when applicable)</li>
-</ul>
+      </a>
 
-<h2>Data Retention</h2>
+      <div class="nav-links">
 
-<p>Deletion requests are normally completed within 30 days unless we are legally required to retain certain information.</p>
+        <a href="./">
+          Home
+        </a>
 
-<h2>Questions?</h2>
+        <a href="privacy.html">
+          Privacy
+        </a>
 
-<p>Contact us anytime at <strong>g4lreviews@gmail.com</strong>.</p>
+        <a
+          class="active"
+          href="delete-account.html"
+          aria-current="page"
+        >
+          Delete Account
+        </a>
 
-</div>
+        <a
+          class="app-button"
+          href="https://g4l-filament-manager.web.app/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Open G4L
+        </a>
+
+      </div>
+
+    </nav>
+
+  </header>
+
+
+  <section class="hero">
+
+    <p class="eyebrow">
+      Your account. Your choice.
+    </p>
+
+    <h1>
+      Delete your G4L account.
+    </h1>
+
+    <p class="hero-copy">
+      If you decide G4L Filament Manager is no longer for you,
+      you can request deletion of your account and associated
+      personal data. We want the process to be clear and easy
+      to understand.
+    </p>
+
+    <div class="hero-note">
+
+      <span
+        class="hero-dot"
+        aria-hidden="true"
+      ></span>
+
+      Account deletion information for G4L Filament Manager
+
+    </div>
+
+  </section>
+
+
+  <main id="main-content">
+
+    <section class="primary-card">
+
+      <h2>
+        Request Account Deletion
+      </h2>
+
+      <p>
+        You may request deletion of your G4L Filament Manager
+        account at any time.
+      </p>
+
+      <p>
+        The easiest option is to use the account-deletion controls
+        available within G4L where supported. You may also submit
+        a deletion request using the email option below.
+      </p>
+
+      <div class="action-row">
+
+        <a
+          class="button button-primary"
+          href="mailto:g4lreviews@gmail.com?subject=Delete%20My%20G4L%20Account"
+        >
+          Email a Deletion Request
+        </a>
+
+        <a
+          class="button button-secondary"
+          href="privacy.html"
+        >
+          Read the Privacy Policy
+        </a>
+
+      </div>
+
+    </section>
+
+
+    <div class="grid">
+
+      <section class="section">
+
+        <h2>
+          How to Request Deletion
+        </h2>
+
+        <div class="numbered-step">
+
+          <div class="step-number">
+            1
+          </div>
+
+          <div class="step-content">
+
+            <strong>
+              Send the request
+            </strong>
+
+            <p>
+              Email
+              <a href="mailto:g4lreviews@gmail.com">
+                g4lreviews@gmail.com
+              </a>
+              using the subject
+              <strong>
+                Delete My G4L Account
+              </strong>.
+            </p>
+
+          </div>
+
+        </div>
+
+
+        <div class="numbered-step">
+
+          <div class="step-number">
+            2
+          </div>
+
+          <div class="step-content">
+
+            <strong>
+              Identify your account
+            </strong>
+
+            <p>
+              Include the email address associated with the
+              G4L account you want deleted.
+            </p>
+
+          </div>
+
+        </div>
+
+
+        <div class="numbered-step">
+
+          <div class="step-number">
+            3
+          </div>
+
+          <div class="step-content">
+
+            <strong>
+              Complete verification if needed
+            </strong>
+
+            <p>
+              We may ask you to confirm that you control the
+              account before completing the request. This helps
+              prevent someone else from deleting your account
+              without permission.
+            </p>
+
+          </div>
+
+        </div>
+
+      </section>
+
+
+      <section class="section">
+
+        <h2>
+          What Will Be Deleted
+        </h2>
+
+        <p>
+          When your account deletion is completed, personal
+          information associated with your G4L account will be
+          deleted or disassociated as appropriate.
+        </p>
+
+        <p>
+          This may include:
+        </p>
+
+        <ul>
+          <li>
+            Your G4L account information
+          </li>
+
+          <li>
+            Your profile information
+          </li>
+
+          <li>
+            Personal account settings and preferences
+          </li>
+
+          <li>
+            Filament inventory belonging specifically to
+            your personal account
+          </li>
+
+          <li>
+            Printer information belonging specifically to
+            your personal account
+          </li>
+
+          <li>
+            Print-job information belonging specifically to
+            your personal account
+          </li>
+
+          <li>
+            Personal notification-registration information
+          </li>
+
+          <li>
+            Other personal data associated specifically with
+            the deleted account
+          </li>
+        </ul>
+
+      </section>
+
+
+      <section class="section full">
+
+        <h2>
+          What About Shared G4L Families?
+        </h2>
+
+        <p>
+          G4L allows users to collaborate inside shared Families.
+          Some information inside a Family may belong to the Family
+          rather than to one individual account.
+        </p>
+
+        <p>
+          If you delete your account, information that belongs to
+          another user's shared Family may remain where necessary
+          for that Family to continue functioning.
+        </p>
+
+        <p>
+          Your personal account information will be removed,
+          deleted or disassociated from that shared information
+          as appropriate.
+        </p>
+
+        <div class="note">
+          Example: deleting your personal G4L account should not
+          automatically erase another Family owner's shared printer
+          inventory or print records merely because you previously
+          had access to them.
+        </div>
+
+      </section>
+
+
+      <section class="section">
+
+        <h2>
+          Data That May Be Retained
+        </h2>
+
+        <p>
+          In limited circumstances, certain information may need
+          to be retained after an account is deleted.
+        </p>
+
+        <p>
+          This may include information reasonably necessary for:
+        </p>
+
+        <ul>
+          <li>
+            Security and fraud prevention
+          </li>
+
+          <li>
+            Legal or regulatory obligations
+          </li>
+
+          <li>
+            Resolving disputes
+          </li>
+
+          <li>
+            Enforcing applicable agreements
+          </li>
+
+          <li>
+            Limited backup-recovery periods
+          </li>
+        </ul>
+
+        <p>
+          Information retained for a legitimate reason will only
+          be kept for as long as reasonably necessary for that
+          purpose.
+        </p>
+
+      </section>
+
+
+      <section class="section">
+
+        <h2>
+          Before You Delete
+        </h2>
+
+        <p>
+          Account deletion is intended to be permanent.
+        </p>
+
+        <div class="warning">
+
+          <strong>
+            Important:
+          </strong>
+
+          Once your account and associated personal information
+          have been deleted, some information may not be recoverable.
+
+        </div>
+
+        <p>
+          If you only need help accessing your account or fixing
+          a problem, you can contact G4L support instead of deleting
+          your account.
+        </p>
+
+      </section>
+
+
+      <section class="section full">
+
+        <h2>
+          Questions or Need Help?
+        </h2>
+
+        <p>
+          If you have questions about account deletion, privacy,
+          or your G4L account, contact us.
+        </p>
+
+        <div class="contact-card">
+
+          <p>
+            <strong>App:</strong><br />
+            G4L Filament Manager
+          </p>
+
+          <p>
+            <strong>Developer:</strong><br />
+            Gamer4Life
+          </p>
+
+          <p>
+            <strong>Email:</strong><br />
+
+            <a href="mailto:g4lreviews@gmail.com">
+              g4lreviews@gmail.com
+            </a>
+          </p>
+
+          <p>
+            <strong>Privacy Policy:</strong><br />
+
+            <a href="privacy.html">
+              View the G4L Privacy Policy
+            </a>
+          </p>
+
+        </div>
+
+      </section>
+
+    </div>
+
+
+    <section class="mission">
+
+      <p class="eyebrow">
+        The G4L approach
+      </p>
+
+      <h2>
+        Built for makers. Built with respect.
+      </h2>
+
+      <p>
+        G4L Filament Manager exists to make 3D printing easier
+        to organize, from a single printer at home to a growing
+        print farm.
+      </p>
+
+      <p>
+        That same philosophy applies to your account:
+        we want G4L to be useful while you choose to use it,
+        and straightforward to leave if you decide it is no
+        longer right for you.
+      </p>
+
+    </section>
+
+  </main>
+
+
+  <footer>
+
+    <div class="footer-inner">
+
+      <div>
+        © 2026 Gamer4Life · G4L Filament Manager
+      </div>
+
+      <div class="footer-links">
+
+        <a href="privacy.html">
+          Privacy Policy
+        </a>
+
+        <a href="delete-account.html">
+          Delete Account
+        </a>
+
+        <a href="mailto:g4lreviews@gmail.com">
+          Contact
+        </a>
+
+      </div>
+
+    </div>
+
+  </footer>
 
 </body>
 </html>
