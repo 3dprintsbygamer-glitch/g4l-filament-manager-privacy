@@ -1,0 +1,1165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Privacy Policy | G4L Filament Manager</title>
+
+  <meta
+    name="description"
+    content="Privacy Policy for G4L Filament Manager. Learn what information G4L collects, why it is used, how it is protected, and how to request deletion."
+  />
+
+  <style>
+    :root {
+      --g4l-yellow: #ffd600;
+      --g4l-yellow-soft: #ffe44d;
+      --background: #090909;
+      --surface: #111111;
+      --surface-light: #191919;
+      --border: #303030;
+      --text: #f5f5f5;
+      --muted: #b8b8b8;
+      --max-width: 1080px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      background:
+        radial-gradient(
+          circle at top right,
+          rgba(255, 214, 0, 0.08),
+          transparent 28rem
+        ),
+        var(--background);
+      color: var(--text);
+      font-family:
+        Inter,
+        ui-sans-serif,
+        system-ui,
+        -apple-system,
+        BlinkMacSystemFont,
+        "Segoe UI",
+        sans-serif;
+      line-height: 1.7;
+    }
+
+    a {
+      color: var(--g4l-yellow);
+      text-decoration: none;
+    }
+
+    a:hover,
+    a:focus {
+      color: var(--g4l-yellow-soft);
+      text-decoration: underline;
+    }
+
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: auto;
+    }
+
+    .skip-link:focus {
+      left: 20px;
+      top: 20px;
+      z-index: 999;
+      padding: 10px 14px;
+      background: var(--g4l-yellow);
+      color: #000;
+      border-radius: 8px;
+      font-weight: 800;
+    }
+
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(9, 9, 9, 0.94);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid rgba(255, 214, 0, 0.18);
+    }
+
+    .nav {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 14px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 24px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      color: #fff;
+      font-weight: 900;
+      letter-spacing: -0.02em;
+      white-space: nowrap;
+    }
+
+    .brand:hover {
+      text-decoration: none;
+      color: #fff;
+    }
+
+    .brand-mark {
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      background: var(--g4l-yellow);
+      color: #000;
+      font-size: 15px;
+      font-weight: 1000;
+      box-shadow: 0 0 22px rgba(255, 214, 0, 0.14);
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.15;
+    }
+
+    .brand-text small {
+      margin-top: 3px;
+      color: var(--muted);
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+    }
+
+    .nav-links a {
+      padding: 8px 11px;
+      border-radius: 8px;
+      color: #dedede;
+      font-size: 14px;
+      font-weight: 700;
+    }
+
+    .nav-links a:hover,
+    .nav-links a:focus {
+      background: #171717;
+      color: var(--g4l-yellow);
+      text-decoration: none;
+    }
+
+    .nav-links a.active {
+      color: var(--g4l-yellow);
+      background: rgba(255, 214, 0, 0.08);
+    }
+
+    .nav-links .app-button {
+      background: var(--g4l-yellow);
+      color: #000;
+      border: 1px solid var(--g4l-yellow);
+    }
+
+    .nav-links .app-button:hover,
+    .nav-links .app-button:focus {
+      background: var(--g4l-yellow-soft);
+      color: #000;
+    }
+
+    .hero {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 72px 24px 34px;
+    }
+
+    .eyebrow {
+      margin: 0 0 10px;
+      color: var(--g4l-yellow);
+      font-size: 13px;
+      font-weight: 900;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 0;
+      max-width: 760px;
+      font-size: clamp(38px, 7vw, 68px);
+      line-height: 1.04;
+      letter-spacing: -0.045em;
+    }
+
+    .hero-copy {
+      max-width: 760px;
+      margin: 22px 0 0;
+      color: #d0d0d0;
+      font-size: 18px;
+    }
+
+    .updated {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 26px;
+      padding: 9px 13px;
+      background: #151515;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .updated-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--g4l-yellow);
+      box-shadow: 0 0 12px rgba(255, 214, 0, 0.45);
+    }
+
+    .privacy-summary {
+      max-width: var(--max-width);
+      margin: 18px auto 0;
+      padding: 0 24px;
+    }
+
+    .summary-card {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      overflow: hidden;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+    }
+
+    .summary-item {
+      padding: 24px;
+    }
+
+    .summary-item + .summary-item {
+      border-left: 1px solid var(--border);
+    }
+
+    .summary-icon {
+      width: 38px;
+      height: 38px;
+      margin-bottom: 14px;
+      border-radius: 10px;
+      display: grid;
+      place-items: center;
+      background: rgba(255, 214, 0, 0.08);
+      border: 1px solid rgba(255, 214, 0, 0.18);
+      color: var(--g4l-yellow);
+      font-weight: 900;
+    }
+
+    .summary-item strong {
+      display: block;
+      margin-bottom: 5px;
+      font-size: 16px;
+    }
+
+    .summary-item p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.55;
+    }
+
+    main {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 32px 24px 70px;
+      display: grid;
+      grid-template-columns: 245px minmax(0, 1fr);
+      gap: 36px;
+      align-items: start;
+    }
+
+    .toc {
+      position: sticky;
+      top: 92px;
+      padding: 20px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+    }
+
+    .toc-title {
+      margin: 0 0 12px;
+      color: #fff;
+      font-size: 13px;
+      font-weight: 900;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .toc a {
+      display: block;
+      margin: 4px 0;
+      padding: 6px 8px;
+      border-radius: 7px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .toc a:hover,
+    .toc a:focus {
+      background: #191919;
+      color: var(--g4l-yellow);
+      text-decoration: none;
+    }
+
+    .policy {
+      min-width: 0;
+    }
+
+    .section {
+      margin-bottom: 18px;
+      padding: 30px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+    }
+
+    .section h2 {
+      margin: 0 0 16px;
+      color: var(--g4l-yellow);
+      font-size: 24px;
+      line-height: 1.25;
+      letter-spacing: -0.02em;
+    }
+
+    .section h3 {
+      margin: 24px 0 8px;
+      color: #fff;
+      font-size: 17px;
+    }
+
+    .section p {
+      margin: 10px 0;
+      color: #d4d4d4;
+    }
+
+    .section ul {
+      margin: 12px 0 8px;
+      padding-left: 22px;
+      color: #d4d4d4;
+    }
+
+    .section li {
+      margin: 7px 0;
+    }
+
+    .note {
+      margin-top: 20px;
+      padding: 16px 18px;
+      border-left: 3px solid var(--g4l-yellow);
+      background: #181818;
+      border-radius: 0 10px 10px 0;
+      color: #d7d7d7;
+    }
+
+    .contact-card {
+      margin-top: 18px;
+      padding: 18px;
+      background: #181818;
+      border: 1px solid #333;
+      border-radius: 12px;
+    }
+
+    .contact-card strong {
+      color: #fff;
+    }
+
+    .mission {
+      margin-top: 28px;
+      position: relative;
+      overflow: hidden;
+      padding: 34px;
+      background:
+        linear-gradient(
+          135deg,
+          rgba(255, 214, 0, 0.10),
+          rgba(255, 214, 0, 0.02) 52%
+        ),
+        #101010;
+      border: 1px solid rgba(255, 214, 0, 0.24);
+      border-radius: 18px;
+    }
+
+    .mission::after {
+      content: "G4L";
+      position: absolute;
+      right: -12px;
+      bottom: -40px;
+      color: rgba(255, 214, 0, 0.035);
+      font-size: 150px;
+      font-weight: 1000;
+      line-height: 1;
+      pointer-events: none;
+    }
+
+    .mission h2 {
+      margin: 0 0 12px;
+      color: var(--g4l-yellow);
+      font-size: 26px;
+    }
+
+    .mission p {
+      position: relative;
+      z-index: 1;
+      max-width: 750px;
+      margin: 8px 0;
+      color: #ddd;
+    }
+
+    .mission strong {
+      color: #fff;
+    }
+
+    footer {
+      border-top: 1px solid #242424;
+      background: #080808;
+    }
+
+    .footer-inner {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 28px 24px 40px;
+      display: flex;
+      justify-content: space-between;
+      gap: 24px;
+      flex-wrap: wrap;
+      color: #929292;
+      font-size: 13px;
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+
+    .footer-links a {
+      color: #bdbdbd;
+    }
+
+    @media (max-width: 850px) {
+      .nav {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+
+      .nav-links {
+        justify-content: flex-start;
+      }
+
+      .hero {
+        padding-top: 50px;
+      }
+
+      .summary-card {
+        grid-template-columns: 1fr;
+      }
+
+      .summary-item + .summary-item {
+        border-left: 0;
+        border-top: 1px solid var(--border);
+      }
+
+      main {
+        grid-template-columns: 1fr;
+      }
+
+      .toc {
+        position: static;
+      }
+    }
+
+    @media (max-width: 560px) {
+      .brand-text small {
+        display: none;
+      }
+
+      .nav-links {
+        gap: 3px;
+      }
+
+      .nav-links a {
+        font-size: 13px;
+      }
+
+      .hero {
+        padding-top: 40px;
+      }
+
+      .hero-copy {
+        font-size: 16px;
+      }
+
+      .section {
+        padding: 22px;
+      }
+
+      .mission {
+        padding: 25px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <a class="skip-link" href="#main-content">Skip to privacy policy</a>
+
+  <header class="site-header">
+    <nav class="nav" aria-label="Main navigation">
+
+      <a class="brand" href="./">
+        <span class="brand-mark">G4L</span>
+
+        <span class="brand-text">
+          G4L Filament Manager
+          <small>Built for makers.</small>
+        </span>
+      </a>
+
+      <div class="nav-links">
+        <a href="./">Home</a>
+
+        <a class="active" href="privacy.html" aria-current="page">
+          Privacy
+        </a>
+
+        <a href="delete-account.html">
+          Delete Account
+        </a>
+
+        <a
+          class="app-button"
+          href="https://g4l-filament-manager.web.app/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Open G4L
+        </a>
+      </div>
+
+    </nav>
+  </header>
+
+
+  <section class="hero">
+
+    <p class="eyebrow">Privacy at G4L</p>
+
+    <h1>
+      Your data deserves clear answers.
+    </h1>
+
+    <p class="hero-copy">
+      This Privacy Policy explains what information G4L Filament Manager
+      may collect, how that information is used, when it may be shared,
+      how long it may be retained, and the choices available to you.
+      We have written it to be useful to real people — not just lawyers.
+    </p>
+
+    <div class="updated">
+      <span class="updated-dot" aria-hidden="true"></span>
+      Effective August 10, 2026
+    </div>
+
+  </section>
+
+
+  <section class="privacy-summary" aria-label="Privacy highlights">
+
+    <div class="summary-card">
+
+      <div class="summary-item">
+        <div class="summary-icon">01</div>
+
+        <strong>Built for the app</strong>
+
+        <p>
+          Information is used to provide G4L features such as accounts,
+          inventory, printers, print jobs, Families, notifications and
+          collaboration.
+        </p>
+      </div>
+
+
+      <div class="summary-item">
+        <div class="summary-icon">02</div>
+
+        <strong>No sale of your data</strong>
+
+        <p>
+          G4L does not sell your personal information and does not use
+          your G4L account data for third-party advertising.
+        </p>
+      </div>
+
+
+      <div class="summary-item">
+        <div class="summary-icon">03</div>
+
+        <strong>You stay in control</strong>
+
+        <p>
+          You may request deletion of your G4L account and associated
+          personal data through the options described below.
+        </p>
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <main id="main-content">
+
+    <aside class="toc" aria-label="Privacy policy contents">
+
+      <p class="toc-title">On this page</p>
+
+      <a href="#about">About this policy</a>
+      <a href="#collect">Information we collect</a>
+      <a href="#camera">Camera & barcode scanning</a>
+      <a href="#use">How information is used</a>
+      <a href="#sharing">Sharing & service providers</a>
+      <a href="#families">Families & shared content</a>
+      <a href="#retention">Data retention</a>
+      <a href="#security">Security</a>
+      <a href="#choices">Your choices & rights</a>
+      <a href="#children">Children's privacy</a>
+      <a href="#changes">Policy changes</a>
+      <a href="#contact">Contact</a>
+
+    </aside>
+
+
+    <div class="policy">
+
+      <section class="section" id="about">
+
+        <h2>1. About This Policy</h2>
+
+        <p>
+          G4L Filament Manager ("G4L", "the App", "we", "us", or "our")
+          is a filament inventory, printer and print-job management
+          application developed and maintained by Gamer4Life.
+        </p>
+
+        <p>
+          This Privacy Policy applies to information processed through
+          G4L Filament Manager, including the Android application and
+          the G4L web application.
+        </p>
+
+        <p>
+          By using G4L Filament Manager, you acknowledge the practices
+          described in this Privacy Policy.
+        </p>
+
+      </section>
+
+
+      <section class="section" id="collect">
+
+        <h2>2. Information We Collect</h2>
+
+        <p>
+          The information processed by G4L depends on which features
+          you use. It may include the following categories.
+        </p>
+
+
+        <h3>Account and profile information</h3>
+
+        <ul>
+          <li>Email address</li>
+          <li>Display name</li>
+          <li>Profile information you choose to provide</li>
+          <li>Profile or Family images you choose to upload</li>
+          <li>Account and Family role information</li>
+        </ul>
+
+
+        <h3>Filament and inventory information</h3>
+
+        <ul>
+          <li>Filament brand, material, color and category</li>
+          <li>Roll weight and remaining filament information</li>
+          <li>Barcodes and product information</li>
+          <li>Storage locations</li>
+          <li>Inventory notes and related information you enter</li>
+        </ul>
+
+
+        <h3>Printer and print-job information</h3>
+
+        <ul>
+          <li>Printer names, models and locations</li>
+          <li>Printer status and print progress</li>
+          <li>Print-job names, status and timing information</li>
+          <li>Other printer or job information you choose to enter</li>
+        </ul>
+
+
+        <h3>Family and collaboration information</h3>
+
+        <ul>
+          <li>Family membership and roles</li>
+          <li>Invitations and collaboration information</li>
+          <li>Messages or content you choose to post in shared G4L areas</li>
+        </ul>
+
+
+        <h3>Technical information</h3>
+
+        <p>
+          Certain technical information may be processed as necessary
+          to operate the App. This may include authentication records,
+          device or platform information, notification registration
+          tokens, timestamps, error information and other technical
+          information required to provide, secure or troubleshoot G4L.
+        </p>
+
+        <div class="note">
+          G4L is designed around information you provide to manage your
+          own 3D-printing workflow. We do not ask for unrelated personal
+          information simply for the sake of collecting it.
+        </div>
+
+      </section>
+
+
+      <section class="section" id="camera">
+
+        <h2>3. Camera & Barcode Scanning</h2>
+
+        <p>
+          G4L may request access to your device camera for features such
+          as barcode scanning.
+        </p>
+
+        <p>
+          When the camera is used for barcode scanning, camera frames
+          are processed for the purpose of recognizing the barcode.
+          G4L does not intentionally save or upload those barcode-scan
+          camera frames as photographs.
+        </p>
+
+        <p>
+          Barcode values and product information resulting from a scan
+          may be stored when needed to provide inventory features.
+        </p>
+
+        <p>
+          If a separate feature allows you to intentionally select or
+          upload an image, that image may be processed or stored as
+          needed to provide the feature you selected.
+        </p>
+
+      </section>
+
+
+      <section class="section" id="use">
+
+        <h2>4. How Your Information Is Used</h2>
+
+        <p>
+          We use information processed through G4L for purposes such as:
+        </p>
+
+        <ul>
+          <li>Creating and maintaining your G4L account</li>
+
+          <li>
+            Providing filament inventory and barcode-management features
+          </li>
+
+          <li>
+            Providing printer and print-job tracking features
+          </li>
+
+          <li>
+            Synchronizing your G4L information across supported devices
+          </li>
+
+          <li>
+            Enabling Family membership, invitations and collaboration
+          </li>
+
+          <li>
+            Delivering notifications that you have enabled
+          </li>
+
+          <li>
+            Authenticating users and helping protect account security
+          </li>
+
+          <li>
+            Maintaining, troubleshooting and improving G4L functionality
+          </li>
+
+          <li>
+            Responding to support, privacy and account-deletion requests
+          </li>
+
+          <li>
+            Meeting applicable legal or regulatory obligations
+          </li>
+        </ul>
+
+
+        <h3>Legal bases where applicable</h3>
+
+        <p>
+          Where privacy law requires a legal basis for processing,
+          information may be processed because it is necessary to
+          provide the service you requested, because you gave consent,
+          because we have a legitimate interest in operating and
+          securing G4L, or because processing is necessary to meet a
+          legal obligation.
+        </p>
+
+      </section>
+
+
+      <section class="section" id="sharing">
+
+        <h2>5. Sharing & Service Providers</h2>
+
+        <p>
+          G4L does not sell your personal information.
+        </p>
+
+        <p>
+          Information may be processed by service providers when
+          necessary to operate G4L. For example, G4L currently uses
+          Google Firebase services for functions such as authentication,
+          cloud-hosted application data, hosting and notifications.
+        </p>
+
+        <p>
+          Service providers may process information according to their
+          own privacy terms and applicable agreements while providing
+          services used by G4L.
+        </p>
+
+        <p>
+          Information may also be disclosed when reasonably necessary
+          to comply with applicable law, respond to valid legal process,
+          protect users, prevent fraud or abuse, or protect the security
+          and integrity of G4L.
+        </p>
+
+      </section>
+
+
+      <section class="section" id="families">
+
+        <h2>6. Families & Shared Content</h2>
+
+        <p>
+          G4L includes collaboration features that may allow users to
+          participate in a shared Family.
+        </p>
+
+        <p>
+          Information you intentionally add to a shared Family may be
+          visible to other members of that Family according to their
+          permissions. This can include shared inventory, printers,
+          print jobs, membership information and messages.
+        </p>
+
+        <p>
+          You should only place information in shared areas that you are
+          comfortable sharing with the members who have access to that
+          Family.
+        </p>
+
+        <p>
+          If you leave or delete your account, shared operational data
+          that belongs to another user's Family may remain where needed
+          for that Family to continue functioning. Personal information
+          associated specifically with your deleted account will be
+          removed, deleted or disassociated as appropriate, subject to
+          legitimate retention requirements described in this policy.
+        </p>
+
+      </section>
+
+
+      <section class="section" id="retention">
+
+        <h2>7. Data Retention & Account Deletion</h2>
+
+        <p>
+          Account-related information is generally retained while your
+          G4L account remains active or for as long as reasonably
+          necessary to provide the features you use.
+        </p>
+
+        <p>
+          When an account-deletion request is completed, G4L will delete
+          the account and personal data associated with that account,
+          except for information that must legitimately be retained for
+          reasons such as security, fraud prevention, dispute resolution,
+          enforcement of agreements, backup recovery periods, or legal
+          and regulatory requirements.
+        </p>
+
+        <p>
+          Any information retained for a legitimate reason will be kept
+          only for as long as reasonably necessary for that purpose.
+        </p>
+
+        <div class="note">
+          Want to delete your account?
+          Visit our
+          <a href="delete-account.html">G4L Account Deletion page</a>
+          for instructions.
+        </div>
+
+      </section>
+
+
+      <section class="section" id="security">
+
+        <h2>8. Security</h2>
+
+        <p>
+          We use reasonable technical and organizational measures
+          intended to protect information against unauthorized access,
+          alteration, disclosure or destruction.
+        </p>
+
+        <p>
+          G4L also relies on established service providers for parts of
+          its authentication, cloud-data and notification infrastructure.
+        </p>
+
+        <p>
+          No internet-connected service can guarantee absolute security.
+          Users should protect their account credentials and contact us
+          if they believe their G4L account may have been compromised.
+        </p>
+
+      </section>
+
+
+      <section class="section" id="choices">
+
+        <h2>9. Your Choices & Privacy Rights</h2>
+
+        <p>
+          Depending on your location and applicable law, you may have
+          rights concerning your personal information. These may include
+          the right to:
+        </p>
+
+        <ul>
+          <li>Request access to personal information about you</li>
+
+          <li>
+            Request correction of inaccurate personal information
+          </li>
+
+          <li>
+            Request deletion of your G4L account and associated
+            personal data
+          </li>
+
+          <li>
+            Object to or request restriction of certain processing
+            where applicable
+          </li>
+
+          <li>
+            Withdraw consent where processing depends on consent
+          </li>
+
+          <li>
+            Request a copy of certain information where applicable
+          </li>
+        </ul>
+
+        <p>
+          We may need to verify your identity before completing certain
+          privacy or account requests in order to protect your account
+          and information.
+        </p>
+
+        <p>
+          You may also control certain app permissions and notification
+          settings through G4L or your device settings.
+        </p>
+
+      </section>
+
+
+      <section class="section" id="children">
+
+        <h2>10. Children's Privacy</h2>
+
+        <p>
+          G4L Filament Manager is not directed to children under 13.
+          Where local law requires a higher minimum age for independent
+          use or consent, that higher age applies.
+        </p>
+
+        <p>
+          We do not knowingly seek to collect personal information from
+          children in violation of applicable law. If you believe a
+          child has provided personal information improperly, please
+          contact us so the situation can be reviewed.
+        </p>
+
+      </section>
+
+
+      <section class="section" id="changes">
+
+        <h2>11. Changes to This Privacy Policy</h2>
+
+        <p>
+          G4L may update this Privacy Policy as the App develops,
+          features change, service providers change, or legal
+          requirements evolve.
+        </p>
+
+        <p>
+          When the policy is updated, the effective date shown near the
+          top of this page will be changed. Material changes may also be
+          communicated through the App or another appropriate method
+          where required.
+        </p>
+
+      </section>
+
+
+      <section class="section" id="contact">
+
+        <h2>12. Contact G4L</h2>
+
+        <p>
+          Questions about this Privacy Policy, your information or an
+          account-deletion request are welcome.
+        </p>
+
+        <div class="contact-card">
+
+          <p>
+            <strong>App:</strong><br />
+            G4L Filament Manager
+          </p>
+
+          <p>
+            <strong>Developer:</strong><br />
+            Gamer4Life
+          </p>
+
+          <p>
+            <strong>Email:</strong><br />
+
+            <a href="mailto:g4lreviews@gmail.com">
+              g4lreviews@gmail.com
+            </a>
+          </p>
+
+          <p>
+            <strong>Account deletion:</strong><br />
+
+            <a href="delete-account.html">
+              View account-deletion instructions
+            </a>
+          </p>
+
+        </div>
+
+      </section>
+
+
+      <section class="mission" aria-labelledby="mission-title">
+
+        <p class="eyebrow">More than inventory</p>
+
+        <h2 id="mission-title">The G4L Mission</h2>
+
+        <p>
+          G4L Filament Manager was created to make 3D printing easier
+          to organize — whether you're running a single printer at home
+          or managing a growing print farm.
+        </p>
+
+        <p>
+          Our goal is simple:
+          <strong>
+            spend less time keeping track of filament, printers and
+            print jobs, and more time creating.
+          </strong>
+        </p>
+
+        <p>
+          We're building G4L around practical tools, clear information
+          and a community-first approach for makers who love bringing
+          ideas to life one layer at a time.
+        </p>
+
+      </section>
+
+    </div>
+
+  </main>
+
+
+  <footer>
+
+    <div class="footer-inner">
+
+      <div>
+        © 2026 Gamer4Life · G4L Filament Manager
+      </div>
+
+      <div class="footer-links">
+
+        <a href="privacy.html">
+          Privacy Policy
+        </a>
+
+        <a href="delete-account.html">
+          Delete Account
+        </a>
+
+        <a href="mailto:g4lreviews@gmail.com">
+          Contact
+        </a>
+
+      </div>
+
+    </div>
+
+  </footer>
+
+</body>
+</html>
